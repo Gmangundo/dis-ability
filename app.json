@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Dis-ability",
+    "slug": "dis-ability",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#F6F8F5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gmangundo.disability"
+    },
+    "android": {
+      "package": "com.gmangundo.disability",
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F8F5"
+      }
+    }
+  }
+}
